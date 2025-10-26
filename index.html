@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotel Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hotel"></i>
+                <span>Luxury Hotel</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#dashboard" class="nav-link active">Dashboard</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#guests" class="nav-link">Guests</a></li>
+                <li><a href="#staff" class="nav-link">Staff</a></li>
+                <li><a href="#reports" class="nav-link">Reports</a></li>
+            </ul>
+            <div class="nav-profile">
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face" alt="Profile" class="profile-img">
+                <span>Admin</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <h1>Dashboard Overview</h1>
+                <p>Welcome to Luxury Hotel Management System</p>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Total Rooms</h3>
+                        <p class="stat-number">120</p>
+                        <span class="stat-change positive">+5% from last month</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Occupied Rooms</h3>
+                        <p class="stat-number">85</p>
+                        <span class="stat-change positive">70.8% occupancy</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Guests Today</h3>
+                        <p class="stat-number">156</p>
+                        <span class="stat-change positive">+12 new arrivals</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h3>Revenue Today</h3>
+                        <p class="stat-number">$12,450</p>
+                        <span class="stat-change positive">+8.2% from yesterday</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="action-buttons">
+                    <button class="action-btn">
+                        <i class="fas fa-plus"></i>
+                        New Booking
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-user-plus"></i>
+                        Add Guest
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-bed"></i>
+                        Room Status
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-chart-bar"></i>
+                        Generate Report
+                    </button>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="recent-activity">
+                <h2>Recent Activity</h2>
+                <div class="activity-list">
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-check-in"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Room 205</strong> - Guest checked in</p>
+                            <span>2 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Room Service</strong> - Order delivered to Room 312</p>
+                            <span>15 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon">
+                            <i class="fas fa-check-out"></i>
+                        </div>
+                        <div class="activity-content">
+                            <p><strong>Room 108</strong> - Guest checked out</p>
+                            <span>1 hour ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms Section -->
+        <section id="rooms" class="section">
+            <div class="section-header">
+                <h1>Room Management</h1>
+                <p>Manage room availability and status</p>
+            </div>
+
+            <div class="room-filters">
+                <button class="filter-btn active">All Rooms</button>
+                <button class="filter-btn">Available</button>
+                <button class="filter-btn">Occupied</button>
+                <button class="filter-btn">Maintenance</button>
+            </div>
+
+            <div class="rooms-grid">
+                <div class="room-card available">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=300&h=200&fit=crop" alt="Deluxe Room">
+                        <div class="room-status">Available</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Suite 101</h3>
+                        <p><i class="fas fa-bed"></i> King Bed</p>
+                        <p><i class="fas fa-users"></i> 2 Guests</p>
+                        <p><i class="fas fa-dollar-sign"></i> $299/night</p>
+                    </div>
+                </div>
+
+                <div class="room-card occupied">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=300&h=200&fit=crop" alt="Executive Room">
+                        <div class="room-status">Occupied</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Executive Suite 205</h3>
+                        <p><i class="fas fa-bed"></i> Queen Bed</p>
+                        <p><i class="fas fa-users"></i> 2 Guests</p>
+                        <p><i class="fas fa-dollar-sign"></i> $199/night</p>
+                    </div>
+                </div>
+
+                <div class="room-card maintenance">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=300&h=200&fit=crop" alt="Presidential Suite">
+                        <div class="room-status">Maintenance</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite 301</h3>
+                        <p><i class="fas fa-bed"></i> King Bed</p>
+                        <p><i class="fas fa-users"></i> 4 Guests</p>
+                        <p><i class="fas fa-dollar-sign"></i> $599/night</p>
+                    </div>
+                </div>
+
+                <div class="room-card available">
+                    <div class="room-image">
+                        <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=300&h=200&fit=crop" alt="Standard Room">
+                        <div class="room-status">Available</div>
+                    </div>
+                    <div class="room-info">
+                        <h3>Standard Room 102</h3>
+                        <p><i class="fas fa-bed"></i> Twin Beds</p>
+                        <p><i class="fas fa-users"></i> 2 Guests</p>
+                        <p><i class="fas fa-dollar-sign"></i> $149/night</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guests Section -->
+        <section id="guests" class="section">
+            <div class="section-header">
+                <h1>Guest Management</h1>
+                <p>Manage guest information and bookings</p>
+            </div>
+
+            <div class="guests-table">
+                <div class="table-header">
+                    <h3>Current Guests</h3>
+                    <button class="add-guest-btn">
+                        <i class="fas fa-plus"></i>
+                        Add Guest
+                    </button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Guest Name</th>
+                            <th>Room</th>
+                            <th>Check-in</th>
+                            <th>Check-out</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="guest-info">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face" alt="Guest">
+                                    <div>
+                                        <strong>John Smith</strong>
+                                        <p>john.smith@email.com</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Suite 205</td>
+                            <td>2024-01-15</td>
+                            <td>2024-01-18</td>
+                            <td><span class="status-badge checked-in">Checked In</span></td>
+                            <td>
+                                <button class="action-icon"><i class="fas fa-edit"></i></button>
+                                <button class="action-icon"><i class="fas fa-eye"></i></button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="guest-info">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face" alt="Guest">
+                                    <div>
+                                        <strong>Sarah Johnson</strong>
+                                        <p>sarah.j@email.com</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>Room 108</td>
+                            <td>2024-01-16</td>
+                            <td>2024-01-20</td>
+                            <td><span class="status-badge checked-in">Checked In</span></td>
+                            <td>
+                                <button class="action-icon"><i class="fas fa-edit"></i></button>
+                                <button class="action-icon"><i class="fas fa-eye"></i></button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Staff Section -->
+        <section id="staff" class="section">
+            <div class="section-header">
+                <h1>Staff Management</h1>
+                <p>Manage hotel staff and schedules</p>
+            </div>
+
+            <div class="staff-grid">
+                <div class="staff-card">
+                    <div class="staff-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Staff Member">
+                    </div>
+                    <div class="staff-info">
+                        <h3>Michael Rodriguez</h3>
+                        <p>Front Desk Manager</p>
+                        <div class="staff-status">
+                            <span class="status-dot online"></span>
+                            <span>Online</span>
+                        </div>
+                        <div class="staff-contact">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="staff-card">
+                    <div class="staff-image">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="Staff Member">
+                    </div>
+                    <div class="staff-info">
+                        <h3>Emily Chen</h3>
+                        <p>Housekeeping Supervisor</p>
+                        <div class="staff-status">
+                            <span class="status-dot busy"></span>
+                            <span>Busy</span>
+                        </div>
+                        <div class="staff-contact">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 234-5678</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="staff-card">
+                    <div class="staff-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Staff Member">
+                    </div>
+                    <div class="staff-info">
+                        <h3>David Wilson</h3>
+                        <p>Concierge</p>
+                        <div class="staff-status">
+                            <span class="status-dot online"></span>
+                            <span>Online</span>
+                        </div>
+                        <div class="staff-contact">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 345-6789</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reports Section -->
+        <section id="reports" class="section">
+            <div class="section-header">
+                <h1>Reports & Analytics</h1>
+                <p>Financial overview and performance metrics</p>
+            </div>
+
+            <div class="reports-grid">
+                <div class="report-card">
+                    <h3>Revenue Overview</h3>
+                    <div class="revenue-chart">
+                        <div class="chart-bars">
+                            <div class="bar" style="height: 60%"></div>
+                            <div class="bar" style="height: 80%"></div>
+                            <div class="bar" style="height: 45%"></div>
+                            <div class="bar" style="height: 90%"></div>
+                            <div class="bar" style="height: 75%"></div>
+                            <div class="bar" style="height: 85%"></div>
+                            <div class="bar" style="height: 70%"></div>
+                        </div>
+                    </div>
+                    <p class="revenue-total">Total: $87,450</p>
+                </div>
+
+                <div class="report-card">
+                    <h3>Occupancy Rate</h3>
+                    <div class="occupancy-circle">
+                        <div class="circle-progress">
+                            <span class="percentage">78%</span>
+                        </div>
+                    </div>
+                    <p>Average occupancy this month</p>
+                </div>
+
+                <div class="report-card">
+                    <h3>Guest Satisfaction</h3>
+                    <div class="satisfaction-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>4.8/5.0 average rating</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
